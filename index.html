@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konsultasi Belajar Profesional</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-content">
+        <div class="logo">KonsultasiBelajar</div>
+
+        <!-- HAMBURGER -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Layanan</a></li>
+            <li><a href="#subjects">Kategori</a></li>
+            <li><a href="#tutors">Tutor</a></li>
+            <li><a href="#contact" class="btn-nav">Daftar</a></li>
+        </ul>
+
+        <div id="jam-navbar" class="jam-navbar"></div>
+    </div>
+    <div id="scroll-progress"></div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero fade-in">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Dapatkan Tutor Profesional untuk Belajarmu</h1>
+            <p>Konsultasi belajar online dengan mentor berpengalaman & fleksibel.</p>
+
+            <form class="search-form" id="searchForm">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Cari tutor atau mata pelajaran..."
+                    required
+                >
+                <select>
+                    <option value="">Pilih Level</option>
+                    <option>SD</option>
+                    <option>SMP</option>
+                    <option>SMA</option>
+                    <option>Kuliah</option>
+                </select>
+                <button type="submit">Cari Tutor</button>
+            </form>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://i.ibb.co/8M2Hk5F/hero-illustration.png" alt="Ilustrasi Belajar">
+        </div>
+    </div>
+</section>
+<!-- ================= ABOUT US ================= -->
+<section id="about" class="about container fade-in">
+    <h2>Tentang Kami</h2>
+
+    <p class="about-desc">
+        <strong>KonsultasiBelajar</strong> adalah platform edukasi yang
+        mempertemukan siswa dengan tutor profesional
+        untuk membantu proses belajar yang lebih efektif,
+        fleksibel, dan terarah.
+    </p>
+
+    <div class="about-grid">
+        <div class="about-card">
+            <h3>🎯 Misi Kami</h3>
+            <p>
+                Memberikan akses belajar berkualitas bagi semua kalangan
+                dengan metode yang personal dan mudah dipahami.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>👩‍🏫 Tutor Terverifikasi</h3>
+            <p>
+                Setiap tutor kami diseleksi berdasarkan kompetensi,
+                pengalaman, dan kemampuan mengajar yang profesional.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>🚀 Metode Modern</h3>
+            <p>
+                Menggabungkan teknologi dan pendekatan belajar yang adaptif
+                sesuai kebutuhan siswa di setiap jenjang.
+            </p>
+        </div>
+    </div>
+</section>
+    <!-- ================= FAQ ================= -->
+<section id="faq" class="faq container fade-in">
+    <h2>Pertanyaan Umum (FAQ)</h2>
+    <div class="accordion">
+
+        <div class="accordion-item">
+            <button class="accordion-header">Bagaimana cara booking tutor?</button>
+            <div class="accordion-content">
+                <p>Kamu bisa klik tombol "Booking Tutor" di profil tutor yang diinginkan, lalu isi form booking dengan data lengkap.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header">Apakah bisa belajar offline?</button>
+            <div class="accordion-content">
+                <p>Ya, beberapa tutor menyediakan layanan offline sesuai lokasi dan kesepakatan.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header">Bagaimana sistem pembayaran?</button>
+            <div class="accordion-content">
+                <p>Pembayaran dilakukan setelah konfirmasi booking via transfer bank atau metode digital yang tersedia.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header">Apakah tersedia trial atau percobaan?</button>
+            <div class="accordion-content">
+                <p>Beberapa tutor menyediakan sesi percobaan, bisa ditanyakan langsung saat booking.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- ================= SOCIAL MEDIA ================= -->
+<section id="social" class="social container fade-in">
+    <h2>Ikuti Kami</h2>
+    <div class="social-icons">
+        <a href="https://www.youtube.com/" target="_blank" class="social-link youtube">YouTube</a>
+        <a href="https://www.instagram.com/" target="_blank" class="social-link instagram">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" class="social-link tiktok">TikTok</a>
+    </div>
+</section>
+
+
+<!-- ================= STATS ================= -->
+<section class="stats container fade-in">
+    <div class="stat">10.000+<span>Siswa</span></div>
+    <div class="stat">500+<span>Tutor</span></div>
+    <div class="stat">95%<span>Kepuasan</span></div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="features container fade-in">
+    <h2>Layanan Unggulan</h2>
+    <div class="feature-grid">
+        <div class="feature-card">🎥 Online / Offline</div>
+        <div class="feature-card">👩‍🏫 Privat</div>
+        <div class="feature-card">⏰ Fleksibel</div>
+        <div class="feature-card">⭐ Premium</div>
+    </div>
+</section>
+
+<!-- ================= SUBJECTS ================= -->
+<section id="subjects" class="subjects container fade-in">
+    <h2>Kategori Populer</h2>
+    <div class="subject-grid">
+        <div class="subject-card">Matematika</div>
+        <div class="subject-card">Fisika</div>
+        <div class="subject-card">Kimia</div>
+        <div class="subject-card">Bahasa Inggris</div>
+        <div class="subject-card">Coding</div>
+        <div class="subject-card">Ekonomi</div>
+    </div>
+</section>
+
+<!-- ================= TUTORS ================= -->
+<section id="tutors" class="tutors container fade-in">
+    <h2>Tutor Pilihan</h2>
+
+    <div class="tutor-grid">
+
+        <div class="tutor-card"
+            data-nama="ajril mumtazi"
+            data-mapel="matematika"
+            data-level="sma">
+            <img src="https://i.pravatar.cc/150?img=12" alt="Ajril Mumtazi">
+            <h3>Ajril Mumtazi</h3>
+            <p>Matematika • SMA</p>
+            <span>⭐ 4.9</span>
+            <button
+                class="btn-book"
+                data-tutor="Ajril Mumtazi"
+                data-mapel="Matematika"
+                data-level="SMA"
+                data-wa="6281234567891"
+                onclick="openBooking(this)">
+                Booking Tutor
+            </button>
+        </div>
+
+        <div class="tutor-card"
+            data-nama="rifki ardi"
+            data-mapel="bahasa inggris"
+            data-level="smp">
+            <img src="https://i.pravatar.cc/150?img=32" alt="Rifki Ardi">
+            <h3>Rifki Ardi</h3>
+            <p>Bahasa Inggris • SMP</p>
+            <span>⭐ 4.8</span>
+            <button
+                class="btn-book"
+                data-tutor="Rifki Ardi"
+                data-mapel="Bahasa Inggris"
+                data-level="SMP"
+                data-wa="6281234567892"
+                onclick="openBooking(this)">
+                Booking Tutor
+            </button>
+        </div>
+
+        <div class="tutor-card"
+            data-nama="sandi"
+            data-mapel="coding"
+            data-level="kuliah">
+            <img src="https://i.pravatar.cc/150?img=45" alt="Sandi">
+            <h3>Sandi</h3>
+            <p>Coding • Kuliah</p>
+            <span>⭐ 5.0</span>
+            <button
+                class="btn-book"
+                data-tutor="Sandi"
+                data-mapel="Coding"
+                data-level="Kuliah"
+                data-wa="6281211071832"
+                onclick="openBooking(this)">
+                Booking Tutor
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta fade-in">
+    <h2>Siap Naik Level Belajarmu?</h2>
+
+    <!-- DESKTOP -->
+    <button class="btn-primary cta-desktop" onclick="openBooking()">
+        Mulai Konsultasi
+    </button>
+
+    <!-- MOBILE -->
+    <a
+        href="https://wa.me/6281234567890"
+        target="_blank"
+        class="btn-primary cta-mobile">
+        Konsultasi via WhatsApp
+    </a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact" class="footer">
+    <p>© 2025 KonsultasiBelajar. All rights reserved.</p>
+</footer>
+
+<!-- ================= MODAL BOOKING ================= -->
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeBooking()">&times;</span>
+        <h3>Form Booking Tutor</h3>
+        <p id="selectedTutor"></p>
+
+        <form id="bookingForm">
+            <input type="text" name="nama" placeholder="Nama Lengkap" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="date" name="tanggal" required>
+            <button type="submit" class="btn-primary">Konfirmasi</button>
+        </form>
+    </div>
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
